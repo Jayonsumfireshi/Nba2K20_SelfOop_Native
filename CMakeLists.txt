@@ -1,4 +1,3 @@
-Cmake
 cmake_minimum_required(VERSION 3.18)
 project(selfoop LANGUAGES C CXX)
 
